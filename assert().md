@@ -1,1 +1,1 @@
-todo
+`function assert(value, expected, cap)`
