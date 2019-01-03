@@ -1,1 +1,1 @@
-Copyright @copy;2019 by Warren Hornsby
+Copyright (c)2019 by Warren Hornsby
