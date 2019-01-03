@@ -1,2 +1,3 @@
-* [Home](https://github.com/wghornsby/lcd/wiki)
+* [[Home]]
 * [[Javascript Library]]
+  * Test
