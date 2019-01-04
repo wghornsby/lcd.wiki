@@ -1,4 +1,4 @@
-For unit testing, to ensure that `value` equals what is `expected`.
+For unit testing, to ensure that a calculated value equals what is expected.
 
 #### `void`assert(`mixed`value, `mixed`expected, `string`cap)
 | Arg | Description |
