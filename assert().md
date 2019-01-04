@@ -7,7 +7,7 @@ For unit testing, to ensure that a calculated value equals what is expected, use
 | **_expected_** | | 
 | **_cap_** | | 
 
-Returns: Nothing
+**Returns:** Nothing
 
 ### Example
 ```javascript
