@@ -3,7 +3,6 @@
   * [[Core Functions]]
     * [[assert()]]
     * [[async()]]
-    * [[copy()]]
     * [[each()]]
     * [[ec()]]
     * [[exception()]]
