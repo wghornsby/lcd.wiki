@@ -12,7 +12,7 @@ Shortcut for invoking a `setTimeout` and, optionally, defining `this` context.
 | _fn_ | Function to invoke asynchronously.| 
 
 ### Example
-```
+```javascript
 my.working(1);
 async(this, function() {
   this.table.load(my.lists.apps);
