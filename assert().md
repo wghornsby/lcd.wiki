@@ -1,4 +1,7 @@
-### `void`assert(`mixed`value, `mixed`expected, `string`cap)
+## `void`assert(`mixed`value, `mixed`expected, `string`cap)
 
-#### Description
-This is the description.
+For unit testing, to ensure that `value` equals what is `expected`.
+
+### Example
+`console.assert(assert(ci, ['022030','Em7'], 'ci'));`
+
