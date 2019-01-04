@@ -21,4 +21,5 @@ var target = {"name":"target"};
 var s1 = {"name":"source","color":"blue","array":[1,2,3]};
 var s2 = {"color":"red"};
 mix(target, s1, s2);
+log(target);  // {"name":"target","color":"blue","array":[1,2,3]}
 ```
