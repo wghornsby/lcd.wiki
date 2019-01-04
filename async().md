@@ -7,7 +7,7 @@ Shortcut for invoking a `setTimeout` and, optionally, defining `this` context.
 > | **_context_** | Object to assign `this` context.| 
 > | **_fn_** | Function to invoke asynchronously.| 
 > 
-> **Returns:** the `int` return value of `setTimeout` (timer reference).
+> **Returns:** the return value of `setTimeout` (timer reference).
 
 ### Example
 ```javascript
