@@ -8,7 +8,7 @@ For unit testing, to ensure that a calculated value equals what is expected, use
 > |**_expected_**|The expected value (of any type) to be compared with _value_.| 
 > |**_cap_**|Optional. Result of the test is logged to console either with or without this identifying label.| 
 >
-> **Returns:** boolean (true if comparison equal). Intended as argument for `Console.assert()`.
+> **Returns:** result of comparison (true if equal). Intended as argument for `Console.assert()`.
 
 Note that both _value_ and _expected_ are JSON-encoded for comparison. 
 
