@@ -1,7 +1,7 @@
 Shortcut for invoking a `setTimeout` and, optionally, defining `this` context.
 
-### `int`async(`function`_fn_) 
-### `int`async(`object`_context_, `function`_fn_)
+### `int`async(`fn`_fn_) 
+### `int`async(`obj`_context_, `fn`_fn_)
 > | Arg | Description |
 > | :-- | :-- |
 > | **_context_** | Object to assign `this` context.| 
