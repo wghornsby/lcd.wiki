@@ -1,6 +1,6 @@
 For unit testing, to ensure that a calculated value equals what is expected, used in conjunction with `Console.assert()`.
 
-### `bool`assert(`mixed`value, `mixed`expected, `str`cap)
+### `bool`assert(`any`value, `any`expected, `str`cap)
 
 > |Arg|Description|
 > |:--|:--|
