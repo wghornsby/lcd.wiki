@@ -1,4 +1,4 @@
-### `void`assert(`mixed`value, `mixed`expected, `string`cap)
+## `void`assert(`mixed`value, `mixed`expected, `string`cap)
 
-## Description
+### Description
 This is the description.
