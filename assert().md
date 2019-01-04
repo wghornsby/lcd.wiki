@@ -11,5 +11,5 @@ Returns: Nothing
 
 ### Example
 ```javascript
-`console.assert(assert(ci, ['022030','Em7'], 'ci'));`
+console.assert(assert(ci, ['022030','Em7'], 'ci'));
 ```
