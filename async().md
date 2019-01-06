@@ -9,6 +9,9 @@ Shortcut for invoking a `setTimeout` and, optionally, defining `this` context.
 > 
 > **Returns:** the return value of `setTimeout` (timer reference).
 
+### Notes
+- `fn` is invoked after a `setTimeout` of 1 ms.
+
 ### Example
 ```javascript
 my.working(1);
