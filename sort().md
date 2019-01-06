@@ -1,4 +1,4 @@
-Sorts an array using a function that converts each array item to a sortable primitive (e.g. a numeric value or string)
+Sorts an array using a function that converts each array item to a sortable primitive (e.g. a numeric value or string).
 
 ### `arr`sort(`arr`arr, `fn`valfn)
 
