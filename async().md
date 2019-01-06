@@ -4,8 +4,8 @@ Shortcut for invoking a `setTimeout` and, optionally, defining `this` context.
 ### `int`async(`obj`_context_, `fn`_fn_)
 > | Arg | Description |
 > | :-- | :-- |
-> | **_context_** | Object to assign `this` context.| 
 > | **_fn_** | Function to invoke asynchronously.| 
+> | **_context_** | Optional. Object to assign `this` context.| 
 > 
 > **Returns:** the return value of `setTimeout` (timer reference).
 
