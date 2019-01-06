@@ -1,0 +1,27 @@
+Sorts an array 
+
+### `arr`sort(`arr`arr, `fn`valfn)
+
+> |Arg|Description|
+> |:--|:--|
+> |**_arr_**|| 
+> |**_valfn_**|| 
+>
+> **Returns:** instance of _arr_ (not a new object).
+
+### Notes
+- 
+
+### Example
+```javascript
+var p1 = {"name":"Barbara","age":63};
+var p2 = {"name":"Albert","age":82};
+var p3 = {"name":"Chris","age":18};
+var people = [p1,p2,p3];
+
+sort(people, function(p) {return p.name})
+log(people) // [{"name":"Albert","age":82},{"name":"Barbara","age":63},{"name":"Chris","age":18}]
+
+sort(people, function(p) {return p.age})
+log(people) // [{"name":"Chris","age":18},{"name":"Barbara","age":63},{"name":"Albert","age":82}]
+```
