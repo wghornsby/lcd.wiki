@@ -17,12 +17,40 @@ Iterates through a collection and invokes a function for each item, with an opti
 - If _items_ is an object (map), the index supplied to _fn_ is the item's property name.
 - _fn_ can "break out" of the `each()` loop by returning a value, which will be the return value of `each()`.
 
-### Example
+### Examples
 ```javascript
-each(recs, function(rec, i) {
-  dostuff(rec);
+var array = ['a','b','c'];
+
+each(array, function(item, i) {
+  log(item + "," + i);
 })
 
+// "a,1"
+// "b,2"
+// "c,3"
+```
+```javascript
+var map = {"make":"Ford","color":"red","age":10};
+
+each(map, function(item, i) {
+  log(item + "," + i);
+})
+
+// "Ford,make"
+// "red,color"
+// "10,age"
+```
+```javascript
+var array = ['a','b','c','d','e','f'];
+
+var found = each(function(item, i) {
+  if (item == 'd') {
+    return i; // item found; break from loop and pass back index
+  }
+})
+log(found) // 3
+```
+```javascript
 var me = {
   find:function(recs) { 
     return each(recs, this, function(rec, i) {
