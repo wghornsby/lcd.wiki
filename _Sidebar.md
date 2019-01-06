@@ -16,7 +16,7 @@
     * [[mix()]]
     * [[resolve()]]
     * [[sort()]]
-    * [[undef()]]
+    * [[undef]]
   * [[Extensions]]
     * [[Array]]
       * [[copy()|Array: copy()]]
