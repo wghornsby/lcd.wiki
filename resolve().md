@@ -28,7 +28,7 @@ log(resolve(clerk, "notaprop")) // null
 log(resolve(clerk, "manager().name")) // "Michael"
 log(resolve(clerk, "manager().name", true)) // "MICHAEL"
 log(resolve(clerk, "manager().manager().name")) // "Jo"
+log(resolve(bmgr, "manager()")) // {"name":"Jo","salary":4000000}
 log(resolve(ceo, "name")) // "Jo"
 log(resolve(ceo, "manager().name")) // null
-log(resolve(bmgr, "manager()")) // {"name":"Jo","salary":4000000}
 ```
