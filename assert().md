@@ -10,7 +10,8 @@ For unit testing, to ensure that a calculated value equals what is expected, use
 >
 > **Returns:** result of comparison (true if equal). Intended as argument for `Console.assert()`.
 
-Both _value_ and _expected_ are JSON-encoded for comparison. 
+### Notes
+- Both _value_ and _expected_ are JSON-encoded for comparison. 
 
 ### Example
 ```javascript
