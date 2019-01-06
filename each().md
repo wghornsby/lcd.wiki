@@ -24,7 +24,6 @@ var array = ['a','b','c'];
 each(array, function(item, i) {
   log(item + "," + i);
 })
-
 // "a,1"
 // "b,2"
 // "c,3"
@@ -35,7 +34,6 @@ var map = {"make":"Ford","color":"red","age":10};
 each(map, function(item, i) {
   log(item + "," + i);
 })
-
 // "Ford,make"
 // "red,color"
 // "10,age"
