@@ -1,4 +1,4 @@
-Used to combine properties of one or more sources to a target object.
+Combines properties of one or more sources to a target object.
 
 ### `obj`mix(`obj`target, `obj`source`[`, `obj`source2, `...]`)
 
