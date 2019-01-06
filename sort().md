@@ -20,8 +20,10 @@ var p3 = {"name":"Chris","age":18};
 var people = [p1,p2,p3];
 
 sort(people, function(p) {return p.name})
-log(people) // [{"name":"Albert","age":82},{"name":"Barbara","age":63},{"name":"Chris","age":18}]
+log(people) 
+// [{"name":"Albert","age":82},{"name":"Barbara","age":63},{"name":"Chris","age":18}]
 
 sort(people, function(p) {return p.age})
-log(people) // [{"name":"Chris","age":18},{"name":"Barbara","age":63},{"name":"Albert","age":82}]
+log(people) 
+// [{"name":"Chris","age":18},{"name":"Barbara","age":63},{"name":"Albert","age":82}]
 ```
