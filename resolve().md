@@ -20,8 +20,8 @@ Resolves a string reference to an object property value.
 ### Example
 ```javascript
 var ceo = {"name":"Jo","salary":4000000};
-var mgr = {"name":"Michael","salary":100000,"manager":function(){return ceo}};
-var clerk = {"name":"Oscar","salary":60000,"manager":function(){return mgr}};
+var bmgr = {"name":"Michael","salary":100000,"manager":function(){return ceo}};
+var clerk = {"name":"Oscar","salary":60000,"manager":function(){return bmgr}};
 
 log(resolve(clerk, "name")) // "Oscar"
 log(resolve(clerk, "notaprop")) // null
@@ -30,5 +30,5 @@ log(resolve(clerk, "manager().name", true)) // "MICHAEL"
 log(resolve(clerk, "manager().manager().name")) // "Jo"
 log(resolve(ceo, "name")) // "Jo"
 log(resolve(ceo, "manager().name")) // null
-log(resolve(mgr, "manager()")) // {"name":"Jo","salary":4000000}
+log(resolve(bmgr, "manager()")) // {"name":"Jo","salary":4000000}
 ```
