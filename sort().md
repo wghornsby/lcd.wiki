@@ -1,11 +1,11 @@
-Sorts an array 
+Sorts an array using a function that converts each array item to a sortable primitive (e.g. a numeric value or string)
 
 ### `arr`sort(`arr`arr, `fn`valfn)
 
 > |Arg|Description|
 > |:--|:--|
-> |**_arr_**|| 
-> |**_valfn_**|| 
+> |**_arr_**|Array to sort.| 
+> |**_valfn_**|Value function to invoke for each item in _arr_.| 
 >
 > **Returns:** instance of _arr_ (not a new object).
 
