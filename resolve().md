@@ -12,12 +12,22 @@ Resolves a string reference to an object property value.
 
 ### Notes
 - _ref_ may be a property name (e.g. `"salary"`), a function name (e.g. `"manager()"`), or any combination separated by dots (e.g. `"manager().salary"`).
+- Function references in _ref_ are limited to functions that do not require an argument.
 - A dot-delimited _ref_ works like regular JavaScript, to progress down through children object(s).   
 - Unlike JavaScript, a "bad" reference (e.g. a reference to a null child) will not produce a run-time error; `resolve()` simply returns a null.
+- If _obj_ is null, `resolve()` returns a null.
 
 ### Example
 ```javascript
 var ceo = {"name":"Jo","salary":4000000};
 var mgr = {"name":"Michael","salary":100000,"manager":function(){return ceo}};
-var emp = {"name":"Bob","salary":40000,"manager":function(){return mgr}};
+var clerk = {"name":"Oscar","salary":60000,"manager":function(){return mgr}};
+log(resolve(clerk, "name")) // "Oscar"
+log(resolve(clerk, "notaprop")) // null
+log(resolve(clerk, "manager().name")) // "Michael"
+log(resolve(clerk, "manager().name", true)) // "MICHAEL"
+log(resolve(clerk, "manager().manager().name")) // "Jo"
+log(resolve(ceo, "name")) // "Jo"
+log(resolve(ceo, "manager().name")) // null
+log(resolve(mgr, "manager()")) // {"name":"Jo","salary":4000000}
 ```
