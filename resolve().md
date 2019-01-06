@@ -22,6 +22,7 @@ Resolves a string reference to an object property value.
 var ceo = {"name":"Jo","salary":4000000};
 var mgr = {"name":"Michael","salary":100000,"manager":function(){return ceo}};
 var clerk = {"name":"Oscar","salary":60000,"manager":function(){return mgr}};
+
 log(resolve(clerk, "name")) // "Oscar"
 log(resolve(clerk, "notaprop")) // null
 log(resolve(clerk, "manager().name")) // "Michael"
