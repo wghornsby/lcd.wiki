@@ -41,7 +41,7 @@ each(map, function(item, i) {
 ```javascript
 var array = ['a','b','c','d','e','f'];
 
-var found = each(function(item, i) {
+var found = each(array, function(item, i) {
   if (item == 'd') {
     return i; // item found; break from loop and pass back index
   }
