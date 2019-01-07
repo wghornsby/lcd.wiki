@@ -13,6 +13,7 @@ For unit testing, as a shortcut for `console.log()`.
 ### Example
 ```javascript
 var a = [1,5,"apple"];
+
 log('Howdy');  // Howdy
 log(a);  // [1,5,"apple"]
 ```
