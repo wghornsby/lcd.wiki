@@ -1,4 +1,4 @@
-For unit testing, to ensure that a calculated value equals what is expected, used in conjunction with `Console.assert()`.
+For unit testing, to enhance logging in conjunction with `Console.assert()`
 
 ### `bool`assert(`any`value, `any`expected`[`, `str`label`]`)
 
