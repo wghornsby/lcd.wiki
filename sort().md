@@ -10,7 +10,8 @@ Sorts an array using a function that converts each array item to a sortable prim
 > **Returns:** instance of _arr_ (not a new object).
 
 ### Notes
-- Code _valfn_ as `function(item)` returning a single "sort value" (numeric or string) by which that item will be sorted against all other items' sort values.   
+- Code _valfn_ as `function(item)` returning a single "sort value" (numeric or string) by which that item will be sorted against all other items' sort values.  
+- Sort is done in ascending order. 
 
 ### Example
 ```javascript
