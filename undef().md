@@ -12,7 +12,7 @@ Tests if a value is undefined.
 
 ### Example
 ```javascript
-var o = {"a":1,"b":null}
+var o = {"a":1,"b":null};
 
 log(undef(o)); // false
 log(undef(o.a)); // false
