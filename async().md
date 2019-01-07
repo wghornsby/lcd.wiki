@@ -1,3 +1,5 @@
+###### Categories: [[Shortcuts]]
+
 Shortcut for invoking a `setTimeout` and, optionally, defining `this` context.
 
 ### `int`async(`fn`_fn_) 
