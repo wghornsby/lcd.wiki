@@ -14,8 +14,8 @@ Tests if a value is undefined.
 ```javascript
 var o = {"a":1,"b":null}
 
-log(undef(o));  // false
-log(undef(o.a));  // false
-log(undef(o.xxx));  // true (property doesn't exist)
-log(undef(o.b));  // false (even though o.b is null)
+log(undef(o)); // false
+log(undef(o.a)); // false
+log(undef(o.xxx)); // true (property doesn't exist)
+log(undef(o.b)); // false (even though o.b is null)
 ```
