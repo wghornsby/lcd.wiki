@@ -5,7 +5,6 @@
     * [[async()]]
     * [[each()]]
     * [[ec()]]
-    * [[exception()]]
     * [[extend()]]
     * [[filter()]]
     * [[getset()]]
