@@ -4,7 +4,6 @@
     * [[assert()]]
     * [[async()]]
     * [[each()]]
-    * [[ec()]]
     * [[extend()]]
     * [[filter()]]
     * [[getset()]]
