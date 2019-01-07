@@ -1,4 +1,4 @@
-For unit testing, to enhance logging in conjunction with `Console.assert()`
+For unit testing, to enhance logging in conjunction with `console.assert()`
 
 ### `bool`assert(`any`value, `any`expected`[`, `str`label`]`)
 
