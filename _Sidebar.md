@@ -6,7 +6,6 @@
     * [[each()]]
     * [[extend()]]
     * [[filter()]]
-    * [[getset()]]
     * [[js()]]
     * [[log()]]
     * [[logg()]]
