@@ -1,6 +1,6 @@
 Combines properties of one or more sources to a target object.
 
-### `obj`mix(`obj`target, `obj`source`[`, `obj`source2, `...]`)
+### `obj`mix(`obj`_target_, `obj`_source_`[`, `obj`_source2_, `...]`)
 
 > |Arg|Description|
 > |:--|:--|
