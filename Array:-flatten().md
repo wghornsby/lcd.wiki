@@ -1,6 +1,6 @@
 Class method. Builds a copy of an array and extracts out any array elements.
 
-### `arr`Array.flatten(`arr`arr)
+### `arr`Array.flatten(`arr`_arr_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_arr_**|The array to flatten.|
