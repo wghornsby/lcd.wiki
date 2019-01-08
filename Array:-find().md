@@ -10,7 +10,7 @@ Instance and static method. Looks for supplied element in array and returns inde
 > **Returns:** index location if _e_ is found; -1 if not found.
 
 ### Notes
-- In the static form, `Array.find()` returns -1 if _arr_ is null or not an array, rather than causing a run-time error.
+- `Array.find()` (static form) returns -1 if _arr_ is null or not an array, rather than causing a run-time error.
 
 ### Example
 ```javascript
