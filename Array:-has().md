@@ -1,6 +1,6 @@
 Instance method. Tests whether the array contains the supplied element.
 
-### `bool`.has(`any`e)
+### `bool`.has(`any`_e_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_e_**|The element to look for.|
