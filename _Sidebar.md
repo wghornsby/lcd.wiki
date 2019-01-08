@@ -24,7 +24,6 @@
       * [[isEmpty()|Array: isEmpty()]]
       * [[push()|Array: push()]]
     * [[Function]]
-      * [[bind()|Function: bind()]]
       * [[curry()|Function: curry()]]
       * [[defer()|Function: defer()]]
       * [[isFunction()|Function: isFunction()]]
