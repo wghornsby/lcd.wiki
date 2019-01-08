@@ -5,10 +5,10 @@ Class method. Tests whether an array is empty.
 > |:-- |:--|
 > |**_arr_**|The array to test.|
 > 
-> **Returns:** `true` if _array_ is empty.
+> **Returns:** true if _array_ is empty.
 
 ### Notes
-- Also returns `true` if _array_ is null. 
+- Also returns true if _array_ is null. 
 
 ### Example
 ```javascript
