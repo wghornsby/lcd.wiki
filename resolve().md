@@ -1,12 +1,12 @@
 Resolves a string reference to an object property value. 
 
-### `any`resolve(`obj`obj, `str`ref`[`, `bool`toUpperCase`]`)
+### `any`resolve(`obj`_obj_, `str`_ref_`[`, `bool`_toUpper_`]`)
 
 > |Arg|Description|
 > |:--|:--|
 > |**_obj_**|The object whose property value is desired.| 
 > |**_ref_**|The property reference chain. See notes and examples below.| 
-> |**_toUpperCase_**|Optional. Will convert returned property value to uppercase if it's a string.| 
+> |**_toUpper_**|Optional. Will convert returned property value to uppercase if it's a string.| 
 >
 > **Returns:** the property value of _obj_ as referenced by parsing _ref_.
 
