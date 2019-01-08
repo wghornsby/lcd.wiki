@@ -1,6 +1,6 @@
 Shortcut for `JSON.stringify()`.
 
-### `string`js(`any`e)
+### `string`js(`any`_e_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_e_**|Thing to send to `JSON.stringify()`|
