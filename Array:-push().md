@@ -1,4 +1,4 @@
-Class method. Inserts an item as last element of an array.
+Static method. Inserts an item as last element of an array.
 
 ### `arr`Array.push(`arr`_arr_, `any`_e_)
 > |Arg|Description|
@@ -9,7 +9,7 @@ Class method. Inserts an item as last element of an array.
 > **Returns:** _arr_.
 
 ### Notes
-- Only difference between this method and the native `.push()` is that `Array.push()` will initialize _arr_ to an empty array if it's null or undefined. 
+- Only difference between this and the native `.push()` is that `Array.push()` will initialize _arr_ to an empty array if it's null or undefined. 
 
 ### Example
 ```javascript
