@@ -14,7 +14,7 @@
     * [[resolve()]]
     * [[sort()]]
     * [[undef()]]
-  * [[Extensions]]
+  * [[Native Extensions]]
     * [[Array]]
       * [[copy()|Array: copy()]]
       * [[find()|Array: find()]]
