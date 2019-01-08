@@ -1,6 +1,6 @@
 Class method. Makes a shallow copy of an array.
 
-### `arr`Array.copy(`arr`arr)
+### `arr`Array.copy(`arr`_arr_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_arr_**|The source array to copy.|
