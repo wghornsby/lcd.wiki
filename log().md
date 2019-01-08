@@ -1,6 +1,6 @@
 For unit testing, as a shortcut for `console.log()`.
 
-### `void`log(`any`e)
+### `void`log(`any`_e_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_e_**|Thing to send to `console.log()`|
