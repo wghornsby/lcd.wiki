@@ -1,4 +1,4 @@
-Class method. Builds a copy of an array and extracts out any array elements.
+Static method. Builds a copy of an array and extracts out any array elements.
 
 ### `arr`Array.flatten(`arr`_arr_)
 > |Arg|Description|
