@@ -1,6 +1,6 @@
 Filters an array by invoking a function against each item and retaining only those which return `true`. 
 
-### `arr`filter(`arr`arr, `fn`include)
+### `arr`filter(`arr`_arr_, `fn`_include_)
 
 > |Arg|Description|
 > |:--|:--|
