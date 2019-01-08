@@ -1,16 +1,16 @@
-Instance and class method. Looks for supplied element in array and returns index if found.
+Instance and static method. Looks for supplied element in array and returns index if found.
 
 ### `int`.find(`any`_e_)
 ### `int`Array.find(`arr`arr, `any`_e_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_e_**|The element to look for.|
-> |**_arr_**|The array to search (in the class method form).|
+> |**_arr_**|The array to search (in the static form).|
 > 
 > **Returns:** index location if _e_ is found; -1 if not found.
 
 ### Notes
-- In the class method form, `Array.find()` returns -1 if _arr_ is null or not an array, rather than causing a run-time error.
+- In the static form, `Array.find()` returns -1 if _arr_ is null or not an array, rather than causing a run-time error.
 
 ### Example
 ```javascript
