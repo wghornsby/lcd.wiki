@@ -1,4 +1,4 @@
-Class method. Makes a shallow copy of an array.
+Static method. Makes a shallow copy of an array.
 
 ### `arr`Array.copy(`arr`_arr_)
 > |Arg|Description|
