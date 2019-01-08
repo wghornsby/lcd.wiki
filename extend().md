@@ -1,6 +1,6 @@
 Creates a new instance of an object, with copied properties from optional mixin objects.
 
-### `obj`extend(`obj`from`[`, `obj`mixin, `...]`)
+### `obj`extend(`obj`_from_`[`, `obj`_mixin_, `...]`)
 
 > |Arg|Description|
 > |:--|:--|
