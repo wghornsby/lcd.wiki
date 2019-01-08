@@ -22,5 +22,5 @@ log(a.find(obj)); // 2
 log(a.find(4)); // -1
 
 log(Array.find(a, obj)); // 2
-log(Array.find(null, 1));  // -1
+log(Array.find(null, 1)); // -1
 ```
