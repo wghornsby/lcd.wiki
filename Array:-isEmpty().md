@@ -16,7 +16,7 @@ var a = [[1,2],3,[4,5,6],7];
 var b = [];
 var c = null;
 
-log(isEmpty(a)); // false
-log(isEmpty(b)); // true
-log(isEmpty(c)); // true
+log(Array.isEmpty(a)); // false
+log(Array.isEmpty(b)); // true
+log(Array.isEmpty(c)); // true
 ```
