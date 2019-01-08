@@ -1,4 +1,4 @@
-Class method. Build an array of arguments supplied to enclosing function.
+Static method. Build an array of arguments supplied to enclosing function.
 
 ### `arr`Array.fromArgs(`arguments`_args_)
 > |Arg|Description|
