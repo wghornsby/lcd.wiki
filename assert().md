@@ -1,6 +1,6 @@
 For unit testing, to enhance logging in conjunction with `console.assert()`
 
-### `bool`assert(`any`value, `any`expected`[`, `str`label`]`)
+### `bool`assert(`any`_value_, `any`_expected_`[`, `str`_label_`]`)
 
 > |Arg|Description|
 > |:--|:--|
