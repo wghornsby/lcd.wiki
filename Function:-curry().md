@@ -1,6 +1,6 @@
 Instance method. Creates a wrapper function with the supplied arguments preset.
 
-### `fn`.curry(`any`_arg_`[`, `any`_arg2, `...]`)
+### `fn`.curry(`any`_arg_`[`, `any`_arg2_, `...]`)
 > |Arg|Description|
 > |:-- |:--|
 > |**_arg_**|An argument to preset to the wrapped function.|
