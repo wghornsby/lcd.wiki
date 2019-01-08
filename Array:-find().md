@@ -1,7 +1,7 @@
 Instance and static method. Looks for supplied element in array and returns index if found.
 
 ### `int`.find(`any`_e_)
-### `int`Array.find(`arr`arr, `any`_e_)
+### `int`Array.find(`arr`_arr_, `any`_e_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_e_**|The element to look for.|
