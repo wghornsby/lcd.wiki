@@ -12,7 +12,7 @@ Instance method. Creates a wrapper function allowing modifications to how the or
 - The first arg of _process_ (origfn) is a reference to the original function.
 - The second and remaining arg(s) of _process_ define the arguments of the wrapper function.
 
-### Examples
+### Example
 ```javascript
 parent.add = function(x, y) {
   return x + y;
@@ -26,21 +26,4 @@ child.add = parent.add.extend(function(origfn, x, y, z) {
 
 log(parent.add(1, 2)); // 3
 log(child.add(1, 2, 3)); // 6
-```
-```javascript
-Menu = {
-  get:function(isBreakfast) {
-    return (isBreakfast) ? 'Eggs' : 'Burger';
-  }
-}
-FastFoodMenu = {
-  get:Menu.get.extend(function(origfn, isBreakfast) {
-    return 'Mc' + origfn(isBreakfast);
-  })
-}
-
-log(Menu.get(0)); // Burger
-log(Menu.get(1)); // Eggs
-log(FastFoodMenu.get(0)); // McBurger
-log(FastFoodMenu.get(1)); // McEggs
 ```
