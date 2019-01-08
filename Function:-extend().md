@@ -1,6 +1,6 @@
 Instance method. Creates a wrapper function allowing modifications to how the original function is invoked. 
 
-### `fn`.extend(`any`_fn`_process_)
+### `fn`.extend(`fn`_process_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_process_**|Function to modify behavior of original function (see below for more details.)|
