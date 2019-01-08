@@ -1,4 +1,4 @@
-Class method. Tests whether an array is empty.
+Static method. Tests whether an array is empty.
 
 ### `bool`Array.isEmpty(`arr`_arr_)
 > |Arg|Description|
