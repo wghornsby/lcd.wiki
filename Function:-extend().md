@@ -17,11 +17,11 @@ Instance method. Creates a wrapper function allowing modifications to how the or
 parent.add = function(x, y) {
   return x + y;
 }
-child.add = parent.add.extend(function(_add, x, y, z) {  
-// first arg (_add) is reference to original function
+child.add = parent.add.extend(function(origfn, x, y, z) {  
+// first arg (origfn) is reference to original function
 // remaining args (x, y, z) define the signature of the wrapper function (child.add)
 // so to invoke child.add, we will pass 3 arguments
-  return _add(_add(x, y), z);
+  return origfn(origfn(x, y), z);
 })
 
 log(parent.add(1, 2)); // 3
@@ -34,8 +34,8 @@ Menu = {
   }
 }
 FastFoodMenu = {
-  get:Menu.get.extend(function(_get, isBreakfast) {
-    return 'Mc' + _get(isBreakfast);
+  get:Menu.get.extend(function(origfn, isBreakfast) {
+    return 'Mc' + origfn(isBreakfast);
   })
 }
 
