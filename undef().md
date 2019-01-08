@@ -1,6 +1,6 @@
 Tests if a value is undefined.
 
-### `bool`undef(`any`e)
+### `bool`undef(`any`_e_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_e_**|Thing to test.|
