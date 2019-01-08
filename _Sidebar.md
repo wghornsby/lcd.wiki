@@ -26,6 +26,7 @@
     * [[Function]]
       * [[curry()|Function: curry()]]
       * [[defer()|Function: defer()]]
+      * [[extend()|Function: extend()]]
       * [[isFunction()|Function: isFunction()]]
     * [[Map]]
       * [[from()|Map: from()]]
