@@ -1,3 +1,3 @@
-## lcd-2.3.01.js
+## Version 3.1
 
 ### Core Functions
