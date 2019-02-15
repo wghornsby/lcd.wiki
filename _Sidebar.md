@@ -12,6 +12,7 @@
     * [[resolve()]]
   * [[Native Extensions]]
     * [[Array]]
+      * [[prototype.findValue()|Array.prototype.findValue()]]
       * [[copy()|Array: copy()]]
       * [[find()|Array: find()]]
       * [[flatten()|Array: flatten()]]
