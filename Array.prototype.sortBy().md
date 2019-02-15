@@ -1,0 +1,26 @@
+Sorts an object array by a comma-delimited reference list.
+
+### `arr`_arr_.sortBy(`string`_refs_)
+> |Arg|Description|
+> |:-- |:--|
+> |**_refs_**|Comma-delimited reference list to sort by.|
+> 
+> **Returns:** _arr_.
+
+### Notes
+- This function allows easy sorting of object arrays by referencing the objects' properties.
+- Each reference in _refs_ is evaluated using the [[resolve()]] function.
+- Sorting is done in-place.
+
+### Example
+```javascript
+class Dog {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+  ageAsHuman:function() {
+    return this.age * 7;
+  }
+}
+```
