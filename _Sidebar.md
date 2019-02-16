@@ -14,7 +14,6 @@
     * [[Array]]
       * [[filterBy()|Array.prototype.filterBy()]]
       * [[findValue()|Array.prototype.findValue()]]
-      * [[push()|Array.push()]]
       * [[sortBy()|Array.prototype.sortBy()]]
     * [[Function]]
       * [[isFunction()|Function.isFunction()]]
