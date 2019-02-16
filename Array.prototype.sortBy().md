@@ -9,7 +9,7 @@ Sorts an object array by a comma-delimited reference list.
 
 ### Notes
 - This function allows easy sorting of object arrays by referencing the objects' properties.
-- Each reference in _refs_ is evaluated using the [[resolve()]] function.
+- Each property reference in _refs_ is evaluated using the [[resolve()]] function.
 - References may be prefixed with a hyphen (-) to indicate a descending sort.
 - Sorting is done in-place.
 
@@ -24,15 +24,14 @@ class Dog {
     return this.age * 7;
   }
 }
-var d1 = new Dog('Fido', 4);
-var d2 = new Dog('Alpha', 6);
-var d3 = new Dog('Rover', 4);
-var dogs = [d1, d2, d3]; 
-// [Fido, Alpha, Rover]
+var fido = new Dog('Fido', 4);
+var alpha = new Dog('Alpha', 6);
+var rover = new Dog('Rover', 4);
+var dogs = [fido, alpha, rover]; 
 dogs.sortBy('name'); 
-// [Alpha, Fido, Rover]
+// [alpha, fido, rover]
 dogs.sortBy('-name'); 
-// [Rover, Fido, Alpha]
+// [rover, fido, alpha]
 dogs.sortBy('ageAsHuman(), -name'); 
-// [Alpha, Rover, Fido]
+// [alpha, rover, fido]
 ```
