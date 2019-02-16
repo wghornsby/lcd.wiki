@@ -27,8 +27,12 @@ class Dog {
 var d1 = new Dog('Fido', 4);
 var d2 = new Dog('Alpha', 6);
 var d3 = new Dog('Rover', 4);
-var dogs = [d1, d2, d3]; // [Fido, Alpha, Rover]
-dogs.sortBy('name'); // [Alpha, Fido, Rover]
-dogs.sortBy('-name'); // [Rover, Fido, Alpha]
-dogs.sortBy('ageAsHuman(), -name'); // [Alpha, Rover, Fido]
+var dogs = [d1, d2, d3]; 
+// [Fido, Alpha, Rover]
+dogs.sortBy('name'); 
+// [Alpha, Fido, Rover]
+dogs.sortBy('-name'); 
+// [Rover, Fido, Alpha]
+dogs.sortBy('ageAsHuman(), -name'); 
+// [Alpha, Rover, Fido]
 ```
