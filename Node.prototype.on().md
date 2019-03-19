@@ -8,13 +8,18 @@ Shortcut for `addEventListener()`.
 > 
 > **Returns:** Self (_node_).
 
-### Example
-```html
-<div class='abc'>First</div>
-<div class='abc'>Second</div>
+### Examples
+```javascript
+$('div1').on('click', div_onclick);
+function div_onclick(event) {
+  alert('click');
+}
 ```
 ```javascript
-var els = $$('.abc');
-log(els.length); // 2
-log(els[1].innerHTML); // Second
+class $Cell extends _Obj {
+  onclick($cell) {}
+  init(td) {
+    this.td = td.on('click', () => this.onclick(this);
+  }
+}
 ```
