@@ -6,7 +6,7 @@ Shortcut for `addEventListener()`.
 > |**_event_**|Event type.|
 > |**_fn_**|Callback function.|
 > 
-> **Returns:** Collection of nodes matching _sel_.
+> **Returns:** Self (_node_).
 
 ### Example
 ```html
