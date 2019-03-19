@@ -8,9 +8,13 @@ Shortcut for `addEventListener()` for each Node in collection.
 > 
 > **Returns:** Self (_nodelist_).
 
-### Examples
+### Example
+```html
+<div class='abc'>First</div>
+<div class='abc'>Second</div>
+```
 ```javascript
-var divs = $$('.divcls').on('click', div_onclick);
+var divs = $$('.abc').on('click', div_onclick);
 function div_onclick(event) {
   alert('click');
 }
