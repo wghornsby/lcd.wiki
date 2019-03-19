@@ -10,7 +10,7 @@ Shortcut for `addEventListener()` for each Node in collection.
 
 ### Examples
 ```javascript
-var divs = $$('.clickdiv').on('click', div_onclick);
+var divs = $$('.divcls').on('click', div_onclick);
 function div_onclick(event) {
   alert('click');
 }
