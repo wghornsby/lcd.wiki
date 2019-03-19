@@ -19,7 +19,7 @@ function div_onclick(event) {
 class $Cell extends _Obj {
   onclick($cell) {}
   init(td) {
-    this.td = td.on('click', () => this.onclick(this);
+    this.td = td.on('click', () => this.onclick(this));
   }
 }
 ```
