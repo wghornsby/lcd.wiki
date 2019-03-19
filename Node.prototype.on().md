@@ -10,7 +10,7 @@ Shortcut for `addEventListener()`.
 
 ### Examples
 ```javascript
-$('div1').on('click', div_onclick);
+var div1 = $('div1').on('click', div_onclick);
 function div_onclick(event) {
   alert('click');
 }
