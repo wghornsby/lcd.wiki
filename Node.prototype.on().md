@@ -1,6 +1,6 @@
 Shortcut for `addEventListener()`.
 
-### `Node`$$(`string`_event_, `fn`_fn_)
+### `Node`_node_.on(`string`_event_, `fn`_fn_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_event_**|Event type.|
