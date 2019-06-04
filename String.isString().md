@@ -12,6 +12,7 @@ Tests whether supplied argument is a string.
 var a = ['apple','banana','cherry'];
 var b = 'howdy';
 var c = function(x) {log(x)};
+
 log(Function.isFunction(a)); // false
 log(Function.isFunction(b)); // true
 log(Function.isFunction(c)); // false
