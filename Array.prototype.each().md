@@ -10,7 +10,7 @@ Iterates through array and invokes a function for each item.
 ### Notes
 - _fn_ is invoked in the form `fn(item, index)`; e.g. both the value of each item and its index are supplied to the function.
 - _fn_ can break out of the `each()` loop by returning a value, which will be the return value of `each()`.
-- To invoke a function for every item regardless of return value (no break out), use [[`all()`|Array.prototype.all()]].
+- To invoke a function for every item regardless of return value (no break out), use [[all()|Array.prototype.all()]].
 
 ### Examples
 ```javascript
