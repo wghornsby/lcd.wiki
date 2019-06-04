@@ -1,7 +1,7 @@
 For unit testing, as a shortcut and enhancement to `console.group()` and `console.groupEnd()`.
 
-### `void`logg(`string`_caption_)
-### `void`logg(`bool`_showElapsed_)
+### logg(`string`_caption_)
+### logg(`bool`_showElapsed_)
 > |Arg|Description|
 > |:-- |:--|
 > |**_caption_**|To invoke `console.group()`.|
