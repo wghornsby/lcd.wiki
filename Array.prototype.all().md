@@ -1,6 +1,6 @@
 Iterates through array and invokes a function for each item.
 
-### `void`_arr_.all(`fn`_fn_) 
+### _arr_.all(`fn`_fn_) 
 > |Arg|Description|
 > |:--|:--|
 > |**_fn_**|Function to invoke for each item contained in _arr_.| 
