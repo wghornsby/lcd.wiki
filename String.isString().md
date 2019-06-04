@@ -13,7 +13,7 @@ var a = ['apple','banana','cherry'];
 var b = 'howdy';
 var c = function(x) {log(x)};
 
-log(Function.isFunction(a)); // false
-log(Function.isFunction(b)); // true
-log(Function.isFunction(c)); // false
+log(String.isString(a)); // false
+log(String.isString(b)); // true
+log(String.isString(c)); // false
 ```
