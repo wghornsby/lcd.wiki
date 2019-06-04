@@ -15,7 +15,6 @@
     * [[priv()]]
     * [[resolve()]]
     * [[rnd()]]
-    * [[wait()]]
   * [[Extensions]]
     * [[Array]]
       * [[all()|Array.prototype.all()]]
