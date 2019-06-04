@@ -1,11 +1,11 @@
 Iterates through array and invokes a function for each item.
 
-### `arr`_arr_.all(`fn`_fn_) 
+### `void`_arr_.all(`fn`_fn_) 
 > |Arg|Description|
 > |:--|:--|
 > |**_fn_**|Function to invoke for each item contained in _arr_.| 
 > 
-> **Returns:** _arr_.
+> **Returns:** nothing.
 
 ### Notes
 - Like `each()`, _fn_ is invoked in the form `fn(item, index)`; e.g. both the value of each item and its index are supplied to the function.
