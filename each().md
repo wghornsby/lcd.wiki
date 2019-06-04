@@ -16,7 +16,7 @@ Iterates through a collection and invokes a function for each item, with an opti
 - _fn_ is invoked in the form `fn(item, index)`; e.g. both the value of each item and its index in the _items_ collection are supplied to the function.
 - If _items_ is an array, the index supplied to _fn_ is the item's integer position in the array.
 - If _items_ is an object (map), the index supplied to _fn_ is the item's property name.
-- _fn_ can "break out" of the `each()` loop by returning a value, which will be the return value of `each()`.
+- _fn_ can break out of the `each()` loop by returning a value, which will be the return value of `each()`.
 
 ### Examples
 ```javascript
