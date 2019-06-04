@@ -23,21 +23,21 @@ Iterates through a collection and invokes a function for each item, with an opti
 var array = ['a','b','c'];
 
 each(array, function(item, i) {
-  log(item + "," + i);
+  log(item + ',' + i);
 })
-// "a,1"
-// "b,2"
-// "c,3"
+// a,0
+// b,1
+// c,2
 ```
 ```javascript
-var map = {"make":"Ford","color":"red","age":10};
+var map = {'make':'Ford','color':'red'.'age':10};
 
 each(map, function(item, i) {
-  log(item + "," + i);
+  log(item + ',' + i);
 })
-// "Ford,make"
-// "red,color"
-// "10,age"
+// Ford,make
+// red,color
+// 10,age
 ```
 ```javascript
 var array = ['a','b','c','d','e','f'];
@@ -61,6 +61,6 @@ var me = {
   matches:function(rec) {
     return rec.name == this.name;
   },
-  name:"Bob"
+  name:'Bob'
 }
 ```
