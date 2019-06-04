@@ -10,7 +10,7 @@ Shortcut for defining private properties (writable but non-enumerable) to an obj
 > **Returns:** nothing.
 
 ### Notes
-- This function is a shortcut for invoking `Object.defineProperty(target, name, {value:value,writable:true}` for each name/value pair in _map_.
+- This function is a shortcut for invoking `Object.defineProperty(target, name, {value:value,writable:true})` for each name/value pair in _map_.
 
 ### Example
 ```javascript
