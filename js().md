@@ -11,6 +11,6 @@ Shortcut for `JSON.stringify()`.
 ```javascript
 var a = [1,5,"apple"];
 
-alert(js(a)); 
+log(js(a)); 
 // [1,5,"apple"]
 ```
