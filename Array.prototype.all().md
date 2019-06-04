@@ -14,8 +14,7 @@ Iterates through array and invokes a function for each item.
 ### Examples
 ```javascript
 var array1 = ['a','b','c'];
-
-array1.each((item, i) => log(item + "," + i));
+array1.all((item, i) => log(item + "," + i));
 // a,0
 // b,1
 // c,2
