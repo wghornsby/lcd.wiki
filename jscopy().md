@@ -9,8 +9,9 @@ Clones an object through JSON serialization/deserialization.
 
 ### Example
 ```javascript
-var a = [1,5,"apple"];
+var source = {'name':'Alpha',age:20};
+var target = jscopy(source);
 
-alert(js(a)); 
-// [1,5,"apple"]
+log(target); 
+// {'name':'Alpha',age:20}
 ```
