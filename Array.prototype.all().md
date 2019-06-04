@@ -9,7 +9,7 @@ Iterates through array and invokes a function for each item.
 
 ### Notes
 - Like `each()`, _fn_ is invoked in the form `fn(item, index)`; e.g. both the value of each item and its index are supplied to the function.
-- The only difference between `all()` and `each()` is that the return value of the provided function is ignored, so there is no way to "break out" of the loop.
+- The only difference between `all()` and `each()` is that the return value of the provided function is ignored, so there is no way to break out of the loop.
 
 ### Examples
 ```javascript
