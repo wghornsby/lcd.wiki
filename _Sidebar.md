@@ -33,6 +33,13 @@
       * [[nullify()|String.nullify()]]
   * [[Object Library]]
     * [[_Obj]]
+      * [[mix()|_Obj.prototype.mix()]]
+      * [[init()|_Obj.prototype.init()]]
+      * [[priv()|_Obj.prototype.priv()]]
+      * [[each()|_Obj.prototype.each()]]
+      * [[all()|_Obj.prototype.all()]]
+      * [[on()|_Obj.prototype.on()]]
+      * [[bubble()|_Obj.prototype.bubble()]]
     * [[_ObjArray]]
 
       
