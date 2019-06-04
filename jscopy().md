@@ -3,7 +3,7 @@ Clones an object through JSON serialization/deserialization.
 ### `obj`jscopy(`obj`_e_)
 > |Arg|Description|
 > |:-- |:--|
-> |**_e_**|Source object to clone.`|
+> |**_e_**|Source object to clone.|
 > 
 > **Returns:** Clone of _e_.
 
