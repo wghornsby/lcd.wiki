@@ -7,6 +7,9 @@ Clones an object through JSON serialization/deserialization.
 > 
 > **Returns:** Clone of _e_.
 
+### Notes
+- This is a shortcut for `o => JSON.parse(JSON.stringify(o))`.
+
 ### Example
 ```javascript
 var source = {'name':'Alpha',age:20};
