@@ -7,7 +7,6 @@
     * [[NodeList.on()|NodeList.prototype.on()]]
   * [[Global Functions]]
     * [[assert()]]
-    * [[async()]]
     * [[each()]]
     * [[js()]]
     * [[jscopy()]]
