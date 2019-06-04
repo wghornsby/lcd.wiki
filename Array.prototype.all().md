@@ -16,8 +16,8 @@ Iterates through array and invokes a function for each item.
 var array1 = ['a','b','c'];
 
 array1.each((item, i) => log(item + "," + i));
-// "a,1"
-// "b,2"
-// "c,3"
+// a,0
+// b,1
+// c,2
 ```
 
