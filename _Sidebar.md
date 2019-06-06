@@ -45,7 +45,7 @@
       * [[get()|_ObjArray.prototype.get()]]
       * [[remove()|_ObjArray.prototype.remove()]]
       * [[add()|_ObjArray.prototype.add()]]
-      * [[indexof()|_ObjArray.prototype.indexof()]]
+      * [[index()|_ObjArray.prototype.index()]]
       * [[map()|_ObjArray.prototype.map()]]
 
       
