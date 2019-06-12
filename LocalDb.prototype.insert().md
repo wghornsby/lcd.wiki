@@ -41,8 +41,4 @@ rows = db.select('PETS').where(row => (row.age > 7 && row.type == 'cat'));
 
 rows = db.select('PETS').where(row => (row.type == 'kangaroo'));
 // []
-
-
-rows = db.select('PETS').where(row => row.age > 7);
-
 ```
