@@ -18,7 +18,7 @@ Retrieves row(s) from a LocalDb table.
 
 ### Examples
 |pet_id|name|type|age|
-|:--|:--|:--|:--|
+|--:|:--|:--|--:|
 |1|Bear|dog|5|
 |2|Dewey|cat|8|
 |3|Millie|cat|1|
