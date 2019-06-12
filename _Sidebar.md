@@ -47,5 +47,15 @@
       * [[add()|_ObjArray.prototype.add()]]
       * [[index()|_ObjArray.prototype.index()]]
       * [[map()|_ObjArray.prototype.map()]]
+  * [[LocalDb]]
+    * [[createTable()|LocalDb.prototype.createTable()]]
+    * [[delete()|LocalDb.prototype.insert()]]
+    * [[drop()|LocalDb.prototype.drop()]]
+    * [[dropTable()|LocalDb.prototype.dropTable()]]
+    * [[insert()|LocalDb.prototype.insert()]]
+    * [[open()|LocalDb.open()]]
+    * [[select()|LocalDb.prototype.insert()]]
+    * [[update()|LocalDb.prototype.insert()]]
 
+    
       
