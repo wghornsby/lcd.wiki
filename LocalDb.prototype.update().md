@@ -28,6 +28,9 @@ Updates row(s) in a LocalDb table.
 ```javascript
 row = db.update('PETS').values{'pet_id':3,'age':2}
 // {'pet_id':3,'name':'Millie','type':'cat','age':2}
+
+row = db.update('PETS').values{'name':'Fred'}
+// throws "PK undefined"
 ```
 |pet_id|name|type|age|
 |--:|:--|:--|--:|
