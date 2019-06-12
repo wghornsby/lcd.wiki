@@ -55,14 +55,14 @@ db.update('PETS').set(row => {row.age = row.age + 10}).where(row => (row.type ==
 |4|Buttercup|dog|22|*updated*|
 |5|Pepper|cat|6||
 ```javascript
-db.update('PETS').set(row => {row.name = 'Updated'}).where();
+db.update('PETS').set(row => {row.name = 'George'}).where();
 ```
 |pet_id|name|type|age||
 |--:|:--|:--|--:|---|
-|1|Updated|dog|16|*updated*|
-|2|Updated|cat|8|*updated*|
-|3|Updated|cat|2|*updated*|
-|4|Updated|dog|22|*updated*|
-|5|Updated|cat|6|*updated*|
+|1|George|dog|16|*updated*|
+|2|George|cat|8|*updated*|
+|3|George|cat|2|*updated*|
+|4|George|dog|22|*updated*|
+|5|George|cat|6|*updated*|
 
 
