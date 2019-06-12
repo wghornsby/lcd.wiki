@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Javascript]]
+* [[JavaScript: Core]]
   * [[DOM Helpers]]
     * [[$()]]
     * [[$$()]]
