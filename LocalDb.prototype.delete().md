@@ -16,6 +16,7 @@ Deletes row(s) from a LocalDb table.
 > 
 > **Returns:** nothing.
 
+### Notes
 - If _filter_ is not supplied, all rows will be deleted.
 
 ### Examples
