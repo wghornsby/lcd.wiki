@@ -31,34 +31,38 @@ Updates row(s) in a LocalDb table.
 |4|Buttercup|dog|12|
 |5|Pepper|cat|6|
 ```javascript
-row = db.update('PETS').values{'pet_id':3,'age':2}
-// {'pet_id':3,'name':'Millie','type':'cat','age':2}
-
 row = db.update('PETS').values{'name':'Fred'}
 // throws "PK undefined"
+
+row = db.update('PETS').values{'pet_id':3,'age':2}
+// {'pet_id':3,'name':'Millie','type':'cat','age':2}
 ```
-|pet_id|name|type|age|
-|--:|:--|:--|--:|
-|3|Millie|cat|2|
+|pet_id|name|type|age||
+|--:|:--|:--|--:|---|
+|1|Bear|dog|5||
+|2|Dewey|cat|8||
+|3|Millie|cat|2|*updated*|
+|4|Buttercup|dog|12||
+|5|Pepper|cat|6||
 ```javascript
 db.update('PETS').set(row => {row.age = row.age + 10}).where(row => (row.type == 'dog'));
 ```
-|pet_id|name|type|age|
-|--:|:--|:--|--:|
-|1|Bear|dog|16|
-|2|Dewey|cat|8|
-|3|Millie|cat|2|
-|4|Buttercup|dog|22|
-|5|Pepper|cat|6|
+|pet_id|name|type|age||
+|--:|:--|:--|--:|---|
+|1|Bear|dog|16|*updated*|
+|2|Dewey|cat|8||
+|3|Millie|cat|2||
+|4|Buttercup|dog|22|*updated*|
+|5|Pepper|cat|6||
 ```javascript
 db.update('PETS').set(row => {row.name = 'Updated'}).where();
 ```
-|pet_id|name|type|age|
-|--:|:--|:--|--:|
-|1|Updated|dog|16|
-|2|Updated|cat|8|
-|3|Updated|cat|2|
-|4|Updated|dog|22|
-|5|Updated|cat|6|
+|pet_id|name|type|age||
+|--:|:--|:--|--:|---|
+|1|Updated|dog|16|*updated*|
+|2|Updated|cat|8|*updated*|
+|3|Updated|cat|2|*updated*|
+|4|Updated|dog|22|*updated*|
+|5|Updated|cat|6|*updated*|
 
 
