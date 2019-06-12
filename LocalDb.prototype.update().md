@@ -17,6 +17,11 @@ Updates row(s) in a LocalDb table.
 > 
 > **Returns:** nothing.
 
+### Notes
+- _values_ must include the primary key field and value of the row to be updated (e.g. `{row_id:12}`)
+- The _setter_ function passes in each row that survives the _filter_ function, allowing you to update the row as desired.
+- If _filter_ is not supplied, all rows will have the _setter_ function applied.
+
 ### Examples
 |pet_id|name|type|age|
 |--:|:--|:--|--:|
@@ -45,4 +50,15 @@ db.update('PETS').set(row => {row.age = row.age + 10}).where(row => (row.type ==
 |3|Millie|cat|2|
 |4|Buttercup|dog|22|
 |5|Pepper|cat|6|
+```javascript
+db.update('PETS').set(row => {row.name = 'Updated'}).where();
+```
+|pet_id|name|type|age|
+|--:|:--|:--|--:|
+|1|Updated|dog|16|
+|2|Updated|cat|8|
+|3|Updated|cat|2|
+|4|Updated|dog|22|
+|5|Updated|cat|6|
+
 
