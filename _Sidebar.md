@@ -47,6 +47,7 @@
       * [[add()|_ObjArray.prototype.add()]]
       * [[index()|_ObjArray.prototype.index()]]
       * [[map()|_ObjArray.prototype.map()]]
+* [[JavaScript: LocalDb]]
   * [[LocalDb]]
     * [[createTable()|LocalDb.prototype.createTable()]]
     * [[delete()|LocalDb.prototype.insert()]]
