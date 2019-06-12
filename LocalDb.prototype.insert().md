@@ -1,0 +1,47 @@
+Retrieves row(s) from a LocalDb table.
+
+### `obj`_db_.select(`str`_table_).pk(`int`_pk_) 
+> |Arg|Description|
+> |:--|:--|
+> |**_table_**|Name of table.| 
+> |**_pk_**|Primary key value of row to retrieve.| 
+> 
+> **Returns:** single row (object), if exists.
+
+### `arr`_db_.select(`str`_table_).where(`fn`_filter_)
+> |Arg|Description|
+> |:--|:--|
+> |**_table_**|Name of table.| 
+> |**_filter_**|Filter function.| 
+> 
+> **Returns:** array of rows (objects) meeting the filter function criteria (may be empty).
+
+### Examples
+|pet_id|name|type|age|
+|:--|:--|:--|:--|
+|1|Bear|dog|5|
+|2|Dewey|cat|8|
+|3|Millie|cat|1|
+|4|Buttercup|dog|12|
+|5|Pepper|cat|6|
+
+```javascript
+row = db.select('PETS').pk(3);  
+// {'pet_id':3,'name':'Millie','type':'cat','age':1}
+
+row = db.select('PETS').pk(14);
+// null
+
+rows = db.select('PETS').where(row => (row.age > 7));
+// [{'pet_id':8,'name':'Dewey','type':'cat','age':8},{'pet_id':12,'name':'Buttercup','type':'dog','age':12}]
+
+rows = db.select('PETS').where(row => (row.age > 7 && row.type == 'cat'));
+// [{'pet_id':8,'name':'Dewey','type':'cat','age':8},{'pet_id':12,'name':'Buttercup','type':'dog','age':12}]
+
+rows = db.select('PETS').where(row => (row.type == 'kangaroo'));
+// []
+
+
+rows = db.select('PETS').where(row => row.age > 7);
+
+```
