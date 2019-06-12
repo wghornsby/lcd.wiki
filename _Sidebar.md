@@ -49,13 +49,13 @@
       * [[map()|_ObjArray.prototype.map()]]
 * [[LocalDb]]
   * [[createTable()|LocalDb.prototype.createTable()]]
-  * [[delete()|LocalDb.prototype.insert()]]
+  * [[delete()|LocalDb.prototype.delete()]]
   * [[drop()|LocalDb.prototype.drop()]]
   * [[dropTable()|LocalDb.prototype.dropTable()]]
   * [[insert()|LocalDb.prototype.insert()]]
   * [[open()|LocalDb.open()]]
-  * [[select()|LocalDb.prototype.insert()]]
-  * [[update()|LocalDb.prototype.insert()]]
+  * [[select()|LocalDb.prototype.select()]]
+  * [[update()|LocalDb.prototype.update()]]
 
     
       
