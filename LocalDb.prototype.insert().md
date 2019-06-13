@@ -17,7 +17,7 @@ Insert row(s) into a LocalDb table.
 |1|Bear|dog|5|
 |2|Dewey|cat|8|
 ```javascript
-row = db.insert('PETS').values('name':'Millie','type':'cat','age':2);
+row = db.insert('PETS').values({'name':'Millie','type':'cat','age':2});
 // {'pet_id':3,'name':'Millie','type':'cat','age':2}
 ```
 |pet_id|name|type|age|
@@ -25,3 +25,15 @@ row = db.insert('PETS').values('name':'Millie','type':'cat','age':2);
 |1|Bear|dog|5|
 |2|Dewey|cat|8|
 |3|Millie|cat|2|
+```javascript
+row = db.insert('PETS').values([
+  {'name':'Buttercup','type':'dog','age':12},
+  {'name':'Pepper','type':'cat','age':6}];
+```
+|pet_id|name|type|age|
+|--:|:--|:--|--:|
+|1|Bear|dog|5|
+|2|Dewey|cat|8|
+|3|Millie|cat|1|
+|4|Buttercup|dog|12|
+|5|Pepper|cat|6|
