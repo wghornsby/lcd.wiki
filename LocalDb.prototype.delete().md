@@ -1,12 +1,12 @@
 Deletes row(s) from a LocalDb table.
 
-### `int`_db_.delete(`str`_table_).pk(`int`_pk_) 
+### _db_.delete(`str`_table_).pk(`int`_pk_) 
 > |Arg|Description|
 > |:--|:--|
 > |**_table_**|Name of table.| 
 > |**_pk_**|Primary key value of row to delete.| 
 > 
-> **Returns:** Number of row(s) deleted (1 or 0).
+> **Returns:** Nothing.
 
 ### `int`_db_.delete(`str`_table_).where(`fn`_filter_)
 > |Arg|Description|
