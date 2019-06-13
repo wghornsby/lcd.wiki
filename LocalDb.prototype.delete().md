@@ -17,7 +17,7 @@ Deletes row(s) from a LocalDb table.
 > **Returns:** nothing.
 
 ### Notes
-- Deleting by pk (primary key) makes use of the primary index. Deleting by filter iterates through all rows to determine candidates (similar to a "table scan").
+- Deleting by _pk_ (primary key) makes use of the primary index. Deleting by _filter_ iterates through all rows to determine candidates (similar to a "table scan").
 - If _filter_ is not supplied in `.where()`, all rows will be deleted.
 
 ### Examples
