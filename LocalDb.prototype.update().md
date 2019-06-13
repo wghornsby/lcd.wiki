@@ -19,7 +19,7 @@ Updates row(s) in a LocalDb table.
 
 ### Notes
 - Updating by values makes use of the primary index. Updating by filter iterates through all rows to determine candidates (similar to a "table scan").
-- _values_ must include the primary key field and value of the row to be updated (e.g. `{row_id:12}`)
+- _values_ must include the primary key field and value of the row to be updated (e.g. `{row_id:12}`).
 - The _setter_ function passes in each row that survives the _filter_ function, allowing you to update the row as desired.
 - If _filter_ is not supplied, all rows will have the _setter_ function applied.
 
