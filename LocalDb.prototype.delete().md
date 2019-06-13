@@ -18,7 +18,7 @@ Deletes row(s) from a LocalDb table.
 
 ### Notes
 - Deleting by pk (primary key) makes use of the primary index. Deleting by filter iterates through all rows to determine candidates (similar to a "table scan").
-- If _filter_ is not supplied, all rows will be deleted.
+- If _filter_ is not supplied in `.where()`, all rows will be deleted.
 
 ### Examples
 |pet_id|name|type|age|
