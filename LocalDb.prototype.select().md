@@ -16,6 +16,10 @@ Retrieves row(s) from a LocalDb table.
 > 
 > **Returns:** array of rows (objects) meeting the filter function criteria (may be empty).
 
+### Notes
+- Selecting by pk (primary key) makes use of the primary index. Selecting by filter iterates through all rows (similar to a "table scan").
+- If _filter_ is not supplied, all rows will be selected.
+
 ### Examples
 |pet_id|name|type|age|
 |--:|:--|:--|--:|
