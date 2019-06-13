@@ -8,16 +8,23 @@ Updates row(s) in a LocalDb table.
 > 
 > **Returns:** single row (object) with updated value(s).
 
-### _db_.update(`str`_table_).set(`fn`_setter_).where(`fn`_filter_)
-### _db_.update(`str`_table_).set(`fn`_setter_).pk(`int`_pk_)
+### `int`_db_.update(`str`_table_).set(`fn`_setter_).where(`fn`_filter_)
 > |Arg|Description|
 > |:--|:--|
 > |**_table_**|Name of table.| 
 > |**_setter_**|Setter function.| 
 > |**_filter_**|Filter function.| 
+> 
+> **Returns:** number of row(s) updated.
+
+### `obj`_db_.update(`str`_table_).set(`fn`_setter_).pk(`int`_pk_)
+> |Arg|Description|
+> |:--|:--|
+> |**_table_**|Name of table.| 
+> |**_setter_**|Setter function.| 
 > |**_pk_**|Primary key value of row to update.| 
 > 
-> **Returns:** nothing.
+> **Returns:** single row (object) with updated value(s).
 
 ### Notes
 - Updating by _values_ or _pk_ makes use of the primary index. Updating by _filter_ iterates through all rows to determine candidates (similar to a "table scan").
