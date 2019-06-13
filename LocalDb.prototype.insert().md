@@ -29,6 +29,7 @@ row = db.insert('PETS').values({'name':'Millie','type':'cat','age':2});
 row = db.insert('PETS').values([
   {'name':'Buttercup','type':'dog','age':12},
   {'name':'Pepper','type':'cat','age':6}];
+// {'pet_id':5,'name':'Pepper','type':'cat','age':6}
 ```
 |pet_id|name|type|age|
 |--:|:--|:--|--:|
