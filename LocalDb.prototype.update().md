@@ -15,6 +15,7 @@ Updates row(s) in a LocalDb table.
 > |**_table_**|Name of table.| 
 > |**_setter_**|Setter function.| 
 > |**_filter_**|Filter function.| 
+> |**_pk_**|Primary key value of row to update.| 
 > 
 > **Returns:** nothing.
 
