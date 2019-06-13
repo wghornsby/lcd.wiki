@@ -1,20 +1,20 @@
 Deletes row(s) from a LocalDb table.
 
-### _db_.delete(`str`_table_).pk(`int`_pk_) 
+### `int`_db_.delete(`str`_table_).pk(`int`_pk_) 
 > |Arg|Description|
 > |:--|:--|
 > |**_table_**|Name of table.| 
 > |**_pk_**|Primary key value of row to delete.| 
 > 
-> **Returns:** nothing.
+> **Returns:** Number of row(s) deleted (1 or 0).
 
-### _db_.delete(`str`_table_).where(`fn`_filter_)
+### `int`_db_.delete(`str`_table_).where(`fn`_filter_)
 > |Arg|Description|
 > |:--|:--|
 > |**_table_**|Name of table.| 
 > |**_filter_**|Filter function.| 
 > 
-> **Returns:** nothing.
+> **Returns:** Number of row(s) deleted.
 
 ### Notes
 - Deleting by _pk_ (primary key) makes use of the primary index. Deleting by _filter_ iterates through all rows to determine candidates (similar to a "table scan").
