@@ -17,7 +17,7 @@ Retrieves row(s) from a LocalDb table.
 > **Returns:** array of rows (objects) meeting the filter function criteria (may be empty).
 
 ### Notes
-- Selecting by pk (primary key) makes use of the primary index. Selecting by filter iterates through all rows (similar to a "table scan").
+- Selecting by _pk_ (primary key) makes use of the primary index. Selecting by _filter_ iterates through all rows (similar to a "table scan").
 - If _filter_ is not supplied in `.where()`, all rows will be selected.
 
 ### Examples
