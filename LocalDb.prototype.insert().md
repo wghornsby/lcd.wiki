@@ -9,7 +9,7 @@ Insert row(s) into a LocalDb table.
 > **Returns:** single row (object) last inserted.
 
 ### Notes
-- The primary key field defined for the table is applied to _values_ with the next auto-incremented value. If the primary key is already defined its value will be ignored (over-written).
+- The primary key field defined for the table is applied to _values_ with the next auto-incremented value. If the primary key is already defined, its value will be ignored (over-written).
 
 ### Examples
 |pet_id|name|type|age|
