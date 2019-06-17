@@ -55,6 +55,7 @@
   * [[insert()|LocalDb.prototype.insert()]]
   * [[open()|LocalDb.open()]]
   * [[select()|LocalDb.prototype.select()]]
+  * [[table()|LocalDb.prototype.table()]]
   * [[update()|LocalDb.prototype.update()]]
 
     
