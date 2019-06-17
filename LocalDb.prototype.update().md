@@ -64,15 +64,29 @@ db.update('PETS').set(row => {row.age = row.age + 10}).where(row => (row.type ==
 |3|Millie|cat|2||
 |4|Buttercup|dog|22|*updated*|
 |5|Pepper|cat|6||
+#
+By using a parameter-less `.where()` to update all rows, you can also add or remove columns, as in the examples below.
 ```javascript
-db.update('PETS').set(row => {row.name = 'George'}).where();
+db.update('PETS').set(row => {row.indoors = true}).where();
 ```
-|pet_id|name|type|age||
-|--:|:--|:--|--:|---|
-|1|George|dog|16|*updated*|
-|2|George|cat|8|*updated*|
-|3|George|cat|2|*updated*|
-|4|George|dog|22|*updated*|
-|5|George|cat|6|*updated*|
+|pet_id|name|type|age|indoors||
+|--:|:--|:--|--:|:--|:--|
+|1|Bear|dog|16|true|*updated*|
+|2|Dewey|cat|8|true|*updated*|
+|3|Millie|cat|2|true|*updated*|
+|4|Buttercup|dog|22|true|*updated*|
+|5|Pepper|cat|6|true|*updated*|
+```javascript
+db.update('PETS').set(row => {delete row.type}).where();
+```
+|pet_id|name|age|indoors||
+|--:|:--|--:|:--|:--|
+|1|Bear|16|true|*updated*|
+|2|Dewey|8|true|*updated*|
+|3|Millie|2|true|*updated*|
+|4|Buttercup|22|true|*updated*|
+|5|Pepper|6|true|*updated*|
+
+
 
 
