@@ -49,10 +49,12 @@ rows = db.select('PETS').where(row => (row.type == 'kangaroo'));
 // []
 
 rows = db.select('PETS').where();
-// [{'pet_id':1,'name':'Bear','type':'dog','age':5},
-//  {'pet_id':2,'name':'Dewey','type':'cat','age':8}]
-//  {'pet_id':3,'name':'Millie','type':'cat','age':1}]
-//  {'pet_id':4,'name':'Buttercup','type':'dog','age':12}]
-//  {'pet_id':5,'name':'Pepper','type':'cat','age':6}]
+// [
+//  {'pet_id':1,'name':'Bear','type':'dog','age':5},
+//  {'pet_id':2,'name':'Dewey','type':'cat','age':8},
+//  {'pet_id':3,'name':'Millie','type':'cat','age':1},
+//  {'pet_id':4,'name':'Buttercup','type':'dog','age':12},
+//  {'pet_id':5,'name':'Pepper','type':'cat','age':6}
+// ]
 
 ```
