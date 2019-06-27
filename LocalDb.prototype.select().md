@@ -37,8 +37,10 @@ row = db.select('PETS').pk(14);
 // null
 
 rows = db.select('PETS').where(row => (row.age > 7));
-// [{'pet_id':2,'name':'Dewey','type':'cat','age':8},
-//  {'pet_id':4,'name':'Buttercup','type':'dog','age':12}]
+// [
+//  {'pet_id':2,'name':'Dewey','type':'cat','age':8},
+//  {'pet_id':4,'name':'Buttercup','type':'dog','age':12}
+// ]
 
 rows = db.select('PETS').where(row => (row.age > 7 && row.type == 'cat'));
 // [{'pet_id':8,'name':'Dewey','type':'cat','age':8}]
