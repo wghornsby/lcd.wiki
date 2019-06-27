@@ -56,7 +56,9 @@ rows = db.select('PETS').where();
 //  {'pet_id':4,'name':'Buttercup','type':'dog','age':12},
 //  {'pet_id':5,'name':'Pepper','type':'cat','age':6}
 // ]
-
+```
+Sorting of the resultset may be accomplished using `sortBy()`.
+```javascript
 rows = db.select('PETS').where().sortBy('type,-age')
 // [
 //  {'pet_id':2,'name':'Dewey','type':'cat','age':8},
