@@ -41,10 +41,10 @@ Updates row(s) in a LocalDb table.
 |4|Buttercup|dog|12|
 |5|Pepper|cat|6|
 ```javascript
-row = db.update('PETS').values{'age':2}
+row = db.update('PETS').values({'age':2});
 // throws "PK undefined"
 
-row = db.update('PETS').values{'pet_id':3,'age':2}
+row = db.update('PETS').values({'pet_id':3,'age':2});
 // {'pet_id':3,'name':'Millie','type':'cat','age':2}
 ```
 |pet_id|name|type|age||
