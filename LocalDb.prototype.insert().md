@@ -1,7 +1,6 @@
 Insert row(s) into a LocalDb table.
 
-### `obj`_db_.insert(`str`_table_).values(`obj`_row_) 
-### `obj`_db_.insert(`str`_table_).values(`arr`_rows_) 
+### `obj`_db_.insert(`str`_table_).values(`mixed`_values_) 
 > |Arg|Description|
 > |:--|:--|
 > |**_table_**|Name of table.| 
